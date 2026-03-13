@@ -751,3 +751,78 @@ Traceback (most recent call last):
     os.makedirs(os.path.dirname(path), exist_ok=True)
   File "<frozen os>", line 225, in makedirs
 PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 17:45:28,758 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 18:18:19,976 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 19:02:07,216 - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-27010' coro=<WebSocketProtocol13.write_message.<locals>.wrapper() done, defined at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\tornado\websocket.py:1111> exception=WebSocketClosedError()>
+Traceback (most recent call last):
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\tornado\websocket.py", line 1113, in wrapper
+    await fut
+tornado.iostream.StreamClosedError: Stream is closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\tornado\websocket.py", line 1115, in wrapper
+    raise WebSocketClosedError()
+tornado.websocket.WebSocketClosedError
