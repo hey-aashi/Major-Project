@@ -1,0 +1,753 @@
+2026-03-13 10:06:39,838 - INFO - REMEDIATION EXECUTED: BLOCK_IP on 192.168.1.100 (iptables -A INPUT -s 192.168.1.100 -j DROP) | TTM: 0.5504s
+2026-03-13 10:06:39,939 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on Server-Node-01 (Moving node Server-Node-01 to Isolated VLAN (ID: 999)) | TTM: 0.6518s
+2026-03-13 10:06:39,961 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on Conn-ID-456 (Applying tc qdisc rate limit (100kbps) to connection Conn-ID-456) | TTM: 0.6730s
+2026-03-13 10:06:39,961 - INFO - No autonomous action taken for Reconnaissance (Severity: 2). Monitoring only.
+2026-03-13 10:08:02,410 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-13 10:08:02,581 - INFO - Starting simulation for 20 packets...
+2026-03-13 10:08:03,289 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:03,290 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:03,499 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:03,499 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:03,709 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:03,710 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:03,912 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:03,912 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:04,105 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:04,105 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:04,317 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:04,317 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:04,521 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:04,522 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:04,730 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:04,731 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:04,931 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:04,931 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:05,139 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:05,140 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:05,345 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:05,347 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:05,553 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:05,555 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:05,755 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:05,755 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:05,948 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:05,948 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:06,141 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:06,142 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:06,330 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:06,330 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:06,519 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:06,521 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:06,701 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:06,702 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:06,899 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:06,899 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:08:07,091 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:08:07,093 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:18:30,150 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-13 10:18:30,284 - INFO - Starting simulation for 20 packets...
+2026-03-13 10:18:30,817 - WARNING - ALERT: Detected Worms (Severity: 10)
+2026-03-13 10:20:27,543 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-13 10:20:27,684 - INFO - Starting simulation for 20 packets...
+2026-03-13 10:20:28,150 - WARNING - ALERT: Detected DoS (Severity: 8)
+2026-03-13 10:21:12,969 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-13 10:21:13,090 - INFO - Starting simulation for 20 packets...
+2026-03-13 10:21:13,765 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:21:22,144 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:21:22,418 - WARNING - ALERT: Detected Generic (Severity: 4)
+2026-03-13 10:21:22,440 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on 192.168.1.104 (Applying tc qdisc rate limit (100kbps) to connection 192.168.1.104) | TTM: 0.1464s
+2026-03-13 10:21:22,842 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:21:22,844 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:21:23,005 - WARNING - ALERT: Detected Generic (Severity: 4)
+2026-03-13 10:21:23,026 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on 192.168.1.108 (Applying tc qdisc rate limit (100kbps) to connection 192.168.1.108) | TTM: 0.1715s
+2026-03-13 10:21:23,168 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:21:23,168 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:21:23,321 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:21:23,322 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:21:23,501 - WARNING - ALERT: Detected Backdoor (Severity: 7)
+2026-03-13 10:21:23,603 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.111 (Moving node 192.168.1.111 to Isolated VLAN (ID: 999)) | TTM: 0.2698s
+2026-03-13 10:21:23,752 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:21:23,752 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 10:21:24,188 - WARNING - ALERT: Detected Backdoor (Severity: 7)
+2026-03-13 10:21:24,289 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.115 (Moving node 192.168.1.115 to Isolated VLAN (ID: 999)) | TTM: 0.2430s
+2026-03-13 10:21:24,425 - WARNING - ALERT: Detected Generic (Severity: 4)
+2026-03-13 10:21:24,447 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on 192.168.1.116 (Applying tc qdisc rate limit (100kbps) to connection 192.168.1.116) | TTM: 0.1460s
+2026-03-13 10:21:24,585 - WARNING - ALERT: Detected Generic (Severity: 4)
+2026-03-13 10:21:24,606 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on 192.168.1.117 (Applying tc qdisc rate limit (100kbps) to connection 192.168.1.117) | TTM: 0.1477s
+2026-03-13 10:21:24,743 - WARNING - ALERT: Detected Generic (Severity: 4)
+2026-03-13 10:21:24,765 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on 192.168.1.118 (Applying tc qdisc rate limit (100kbps) to connection 192.168.1.118) | TTM: 0.1478s
+2026-03-13 10:21:24,919 - WARNING - ALERT: Detected Analysis (Severity: 3)
+2026-03-13 10:21:24,919 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 15:40:25,602 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-13 15:40:32,661 - WARNING - From c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-13 15:41:45,567 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 15:42:04,467 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 15:42:05,466 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on 10.1.1.100 (Applying tc qdisc rate limit (100kbps) to connection 10.1.1.100) | TTM: 0.9932s
+2026-03-13 15:45:53,903 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 15:46:26,451 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 15:46:47,098 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 15:47:08,606 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 15:47:09,272 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.143 (Moving node 192.168.1.143 to Isolated VLAN (ID: 999)) | TTM: 0.6463s
+2026-03-13 15:54:31,979 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 15:54:32,392 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.163 (Moving node 192.168.1.163 to Isolated VLAN (ID: 999)) | TTM: 0.3955s
+2026-03-13 15:57:17,034 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-13 15:57:20,514 - WARNING - From c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-13 15:57:21,178 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.122 (Moving node 192.168.1.122 to Isolated VLAN (ID: 999)) | TTM: 0.6721s
+2026-03-13 15:57:22,806 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.112 (Moving node 192.168.1.112 to Isolated VLAN (ID: 999)) | TTM: 0.1969s
+2026-03-13 15:57:24,044 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.199 (Moving node 192.168.1.199 to Isolated VLAN (ID: 999)) | TTM: 0.1959s
+2026-03-13 15:57:25,272 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.126 (Moving node 192.168.1.126 to Isolated VLAN (ID: 999)) | TTM: 0.1883s
+2026-03-13 15:57:26,514 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.100 (Moving node 192.168.1.100 to Isolated VLAN (ID: 999)) | TTM: 0.2046s
+2026-03-13 15:57:27,731 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.158 (Moving node 192.168.1.158 to Isolated VLAN (ID: 999)) | TTM: 0.1711s
+2026-03-13 15:57:28,947 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.132 (Moving node 192.168.1.132 to Isolated VLAN (ID: 999)) | TTM: 0.1807s
+2026-03-13 15:57:30,152 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.130 (Moving node 192.168.1.130 to Isolated VLAN (ID: 999)) | TTM: 0.1747s
+2026-03-13 15:57:31,351 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.135 (Moving node 192.168.1.135 to Isolated VLAN (ID: 999)) | TTM: 0.1662s
+2026-03-13 15:57:32,547 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.175 (Moving node 192.168.1.175 to Isolated VLAN (ID: 999)) | TTM: 0.1616s
+2026-03-13 15:57:33,746 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.149 (Moving node 192.168.1.149 to Isolated VLAN (ID: 999)) | TTM: 0.1672s
+2026-03-13 15:57:34,950 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.154 (Moving node 192.168.1.154 to Isolated VLAN (ID: 999)) | TTM: 0.1685s
+2026-03-13 15:57:36,149 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.180 (Moving node 192.168.1.180 to Isolated VLAN (ID: 999)) | TTM: 0.1663s
+2026-03-13 15:57:37,352 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.145 (Moving node 192.168.1.145 to Isolated VLAN (ID: 999)) | TTM: 0.1674s
+2026-03-13 15:57:38,547 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.156 (Moving node 192.168.1.156 to Isolated VLAN (ID: 999)) | TTM: 0.1636s
+2026-03-13 15:57:39,749 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.101 (Moving node 192.168.1.101 to Isolated VLAN (ID: 999)) | TTM: 0.1699s
+2026-03-13 15:57:40,945 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.157 (Moving node 192.168.1.157 to Isolated VLAN (ID: 999)) | TTM: 0.1654s
+2026-03-13 15:57:42,145 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.198 (Moving node 192.168.1.198 to Isolated VLAN (ID: 999)) | TTM: 0.1659s
+2026-03-13 15:57:43,343 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.133 (Moving node 192.168.1.133 to Isolated VLAN (ID: 999)) | TTM: 0.1667s
+2026-03-13 15:57:44,541 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.183 (Moving node 192.168.1.183 to Isolated VLAN (ID: 999)) | TTM: 0.1664s
+2026-03-13 15:57:45,696 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 15:57:45,948 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.169 (Moving node 192.168.1.169 to Isolated VLAN (ID: 999)) | TTM: 0.3755s
+2026-03-13 15:57:47,435 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.190 (Moving node 192.168.1.190 to Isolated VLAN (ID: 999)) | TTM: 0.2226s
+2026-03-13 15:57:48,634 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.135 (Moving node 192.168.1.135 to Isolated VLAN (ID: 999)) | TTM: 0.1694s
+2026-03-13 15:57:49,837 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.150 (Moving node 192.168.1.150 to Isolated VLAN (ID: 999)) | TTM: 0.1700s
+2026-03-13 15:57:51,040 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.137 (Moving node 192.168.1.137 to Isolated VLAN (ID: 999)) | TTM: 0.1724s
+2026-03-13 15:57:52,246 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.187 (Moving node 192.168.1.187 to Isolated VLAN (ID: 999)) | TTM: 0.1720s
+2026-03-13 15:57:53,442 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.152 (Moving node 192.168.1.152 to Isolated VLAN (ID: 999)) | TTM: 0.1674s
+2026-03-13 15:57:54,655 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.117 (Moving node 192.168.1.117 to Isolated VLAN (ID: 999)) | TTM: 0.1805s
+2026-03-13 15:57:55,857 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.199 (Moving node 192.168.1.199 to Isolated VLAN (ID: 999)) | TTM: 0.1694s
+2026-03-13 15:57:57,056 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.138 (Moving node 192.168.1.138 to Isolated VLAN (ID: 999)) | TTM: 0.1664s
+2026-03-13 15:57:58,261 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.164 (Moving node 192.168.1.164 to Isolated VLAN (ID: 999)) | TTM: 0.1753s
+2026-03-13 15:58:20,434 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-13 15:58:23,947 - WARNING - From c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-13 15:58:24,537 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.146 (Moving node 192.168.1.146 to Isolated VLAN (ID: 999)) | TTM: 0.5962s
+2026-03-13 15:58:41,351 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 15:58:41,580 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on 192.168.1.183 (Applying tc qdisc rate limit (100kbps) to connection 192.168.1.183) | TTM: 0.2197s
+2026-03-13 16:00:09,973 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 16:00:10,137 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on 10.1.1.100 (Applying tc qdisc rate limit (100kbps) to connection 10.1.1.100) | TTM: 0.1571s
+2026-03-13 16:00:51,929 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-13 16:00:54,857 - WARNING - From c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-13 16:00:55,050 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:00:56,378 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.177 (Moving node 192.168.1.177 to Isolated VLAN (ID: 999)) | TTM: 0.1668s
+2026-03-13 16:00:57,567 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.183 (Moving node 192.168.1.183 to Isolated VLAN (ID: 999)) | TTM: 0.1622s
+2026-03-13 16:00:58,790 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.115 (Moving node 192.168.1.115 to Isolated VLAN (ID: 999)) | TTM: 0.1912s
+2026-03-13 16:00:59,919 - INFO - No autonomous action taken for Reconnaissance (Severity: 2). Monitoring only.
+2026-03-13 16:01:01,041 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:01:01,663 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 16:03:25,492 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 16:03:25,659 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:03:26,875 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.148 (Moving node 192.168.1.148 to Isolated VLAN (ID: 999)) | TTM: 0.1713s
+2026-03-13 16:03:28,090 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.155 (Moving node 192.168.1.155 to Isolated VLAN (ID: 999)) | TTM: 0.1650s
+2026-03-13 16:03:29,196 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:03:30,295 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:03:31,395 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:03:32,611 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.110 (Moving node 192.168.1.110 to Isolated VLAN (ID: 999)) | TTM: 0.1824s
+2026-03-13 16:03:33,829 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.147 (Moving node 192.168.1.147 to Isolated VLAN (ID: 999)) | TTM: 0.1719s
+2026-03-13 16:03:35,040 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.108 (Moving node 192.168.1.108 to Isolated VLAN (ID: 999)) | TTM: 0.1751s
+2026-03-13 16:03:36,233 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.152 (Moving node 192.168.1.152 to Isolated VLAN (ID: 999)) | TTM: 0.1639s
+2026-03-13 16:03:37,439 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.100 (Moving node 192.168.1.100 to Isolated VLAN (ID: 999)) | TTM: 0.1662s
+2026-03-13 16:03:38,538 - INFO - No autonomous action taken for Reconnaissance (Severity: 2). Monitoring only.
+2026-03-13 16:03:39,735 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.135 (Moving node 192.168.1.135 to Isolated VLAN (ID: 999)) | TTM: 0.1629s
+2026-03-13 16:03:40,936 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.175 (Moving node 192.168.1.175 to Isolated VLAN (ID: 999)) | TTM: 0.1678s
+2026-03-13 16:03:42,141 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.125 (Moving node 192.168.1.125 to Isolated VLAN (ID: 999)) | TTM: 0.1718s
+2026-03-13 16:03:43,239 - INFO - No autonomous action taken for Reconnaissance (Severity: 2). Monitoring only.
+2026-03-13 16:03:44,443 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.108 (Moving node 192.168.1.108 to Isolated VLAN (ID: 999)) | TTM: 0.1668s
+2026-03-13 16:03:45,641 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.156 (Moving node 192.168.1.156 to Isolated VLAN (ID: 999)) | TTM: 0.1656s
+2026-03-13 16:03:46,749 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:03:47,958 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.126 (Moving node 192.168.1.126 to Isolated VLAN (ID: 999)) | TTM: 0.1725s
+2026-03-13 16:03:49,165 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.148 (Moving node 192.168.1.148 to Isolated VLAN (ID: 999)) | TTM: 0.1721s
+2026-03-13 16:03:50,266 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:03:51,365 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:03:52,461 - INFO - No autonomous action taken for Reconnaissance (Severity: 2). Monitoring only.
+2026-03-13 16:03:53,660 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.111 (Moving node 192.168.1.111 to Isolated VLAN (ID: 999)) | TTM: 0.1659s
+2026-03-13 16:03:54,861 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.174 (Moving node 192.168.1.174 to Isolated VLAN (ID: 999)) | TTM: 0.1638s
+2026-03-13 16:03:55,958 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:03:57,156 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.152 (Moving node 192.168.1.152 to Isolated VLAN (ID: 999)) | TTM: 0.1638s
+2026-03-13 16:03:58,254 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:03:59,453 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.194 (Moving node 192.168.1.194 to Isolated VLAN (ID: 999)) | TTM: 0.1667s
+2026-03-13 16:04:00,559 - INFO - No autonomous action taken for Reconnaissance (Severity: 2). Monitoring only.
+2026-03-13 16:04:01,758 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.162 (Moving node 192.168.1.162 to Isolated VLAN (ID: 999)) | TTM: 0.1633s
+2026-03-13 16:04:02,859 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:03,957 - INFO - No autonomous action taken for Reconnaissance (Severity: 2). Monitoring only.
+2026-03-13 16:04:05,054 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:06,147 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:07,350 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.186 (Moving node 192.168.1.186 to Isolated VLAN (ID: 999)) | TTM: 0.1710s
+2026-03-13 16:04:08,567 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.115 (Moving node 192.168.1.115 to Isolated VLAN (ID: 999)) | TTM: 0.1769s
+2026-03-13 16:04:09,777 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.192 (Moving node 192.168.1.192 to Isolated VLAN (ID: 999)) | TTM: 0.1698s
+2026-03-13 16:04:10,976 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.170 (Moving node 192.168.1.170 to Isolated VLAN (ID: 999)) | TTM: 0.1671s
+2026-03-13 16:04:12,073 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:13,295 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.104 (Moving node 192.168.1.104 to Isolated VLAN (ID: 999)) | TTM: 0.1833s
+2026-03-13 16:04:14,498 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.185 (Moving node 192.168.1.185 to Isolated VLAN (ID: 999)) | TTM: 0.1703s
+2026-03-13 16:04:15,593 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:16,800 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.187 (Moving node 192.168.1.187 to Isolated VLAN (ID: 999)) | TTM: 0.1774s
+2026-03-13 16:04:17,900 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:19,111 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.112 (Moving node 192.168.1.112 to Isolated VLAN (ID: 999)) | TTM: 0.1709s
+2026-03-13 16:04:20,227 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:21,438 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.112 (Moving node 192.168.1.112 to Isolated VLAN (ID: 999)) | TTM: 0.1750s
+2026-03-13 16:04:22,551 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:23,655 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:24,790 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on 192.168.1.163 (Applying tc qdisc rate limit (100kbps) to connection 192.168.1.163) | TTM: 0.0955s
+2026-03-13 16:04:25,897 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:27,098 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.176 (Moving node 192.168.1.176 to Isolated VLAN (ID: 999)) | TTM: 0.1698s
+2026-03-13 16:04:28,193 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:29,289 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:30,494 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.101 (Moving node 192.168.1.101 to Isolated VLAN (ID: 999)) | TTM: 0.1705s
+2026-03-13 16:04:31,694 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.113 (Moving node 192.168.1.113 to Isolated VLAN (ID: 999)) | TTM: 0.1666s
+2026-03-13 16:04:32,790 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:33,989 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.129 (Moving node 192.168.1.129 to Isolated VLAN (ID: 999)) | TTM: 0.1682s
+2026-03-13 16:04:35,183 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.160 (Moving node 192.168.1.160 to Isolated VLAN (ID: 999)) | TTM: 0.1640s
+2026-03-13 16:04:36,379 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.134 (Moving node 192.168.1.134 to Isolated VLAN (ID: 999)) | TTM: 0.1665s
+2026-03-13 16:04:37,470 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:38,674 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.123 (Moving node 192.168.1.123 to Isolated VLAN (ID: 999)) | TTM: 0.1729s
+2026-03-13 16:04:39,775 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:40,978 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.199 (Moving node 192.168.1.199 to Isolated VLAN (ID: 999)) | TTM: 0.1666s
+2026-03-13 16:04:42,181 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.134 (Moving node 192.168.1.134 to Isolated VLAN (ID: 999)) | TTM: 0.1645s
+2026-03-13 16:04:43,379 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.104 (Moving node 192.168.1.104 to Isolated VLAN (ID: 999)) | TTM: 0.1633s
+2026-03-13 16:04:44,487 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:45,582 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:46,680 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:47,787 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:48,896 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:04:50,098 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.121 (Moving node 192.168.1.121 to Isolated VLAN (ID: 999)) | TTM: 0.1649s
+2026-03-13 16:04:51,300 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.146 (Moving node 192.168.1.146 to Isolated VLAN (ID: 999)) | TTM: 0.1689s
+2026-03-13 16:04:52,421 - INFO - REMEDIATION EXECUTED: RATE_LIMIT on 192.168.1.106 (Applying tc qdisc rate limit (100kbps) to connection 192.168.1.106) | TTM: 0.0892s
+2026-03-13 16:04:53,615 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.164 (Moving node 192.168.1.164 to Isolated VLAN (ID: 999)) | TTM: 0.1639s
+2026-03-13 16:04:54,816 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.190 (Moving node 192.168.1.190 to Isolated VLAN (ID: 999)) | TTM: 0.1671s
+2026-03-13 16:04:56,013 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.165 (Moving node 192.168.1.165 to Isolated VLAN (ID: 999)) | TTM: 0.1654s
+2026-03-13 16:04:57,218 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.164 (Moving node 192.168.1.164 to Isolated VLAN (ID: 999)) | TTM: 0.1691s
+2026-03-13 16:04:58,303 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 16:14:47,835 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 16:14:54,855 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 16:39:48,472 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
+2026-03-13 16:39:48,800 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.109 (Moving node 192.168.1.109 to Isolated VLAN (ID: 999)) | TTM: 0.3193s
+2026-03-13 16:39:49,928 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:39:51,155 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.181 (Moving node 192.168.1.181 to Isolated VLAN (ID: 999)) | TTM: 0.1909s
+2026-03-13 16:39:52,260 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:39:53,476 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.102 (Moving node 192.168.1.102 to Isolated VLAN (ID: 999)) | TTM: 0.1836s
+2026-03-13 16:39:54,583 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:39:55,698 - INFO - No autonomous action taken for Analysis (Severity: 3). Monitoring only.
+2026-03-13 16:39:56,930 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.178 (Moving node 192.168.1.178 to Isolated VLAN (ID: 999)) | TTM: 0.1864s
+2026-03-13 16:39:58,162 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.110 (Moving node 192.168.1.110 to Isolated VLAN (ID: 999)) | TTM: 0.1895s
+2026-03-13 16:39:59,369 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.100 (Moving node 192.168.1.100 to Isolated VLAN (ID: 999)) | TTM: 0.1686s
+2026-03-13 16:40:00,594 - INFO - REMEDIATION EXECUTED: ISOLATE_NODE on 192.168.1.108 (Moving node 192.168.1.108 to Isolated VLAN (ID: 999)) | TTM: 0.1896s
+2026-03-13 16:40:01,209 - ERROR - Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py:546>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 546, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 643, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 802, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1299, in _populate_user_info_msg
+    inst = Installation.instance()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 310, in instance
+    cls._instance = Installation()
+                    ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 319, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 291, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "c:\Users\aashi\OneDrive\personal\major project\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\aashi\\.streamlit'
